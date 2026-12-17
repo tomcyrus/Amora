@@ -1,0 +1,254 @@
+[
+  {
+    "name": "Sunny / Clear",
+    "id": 0,
+    "asset": "Weather3D00",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-b78e9d1a-4881-4505-966c-33f57eb668ab.png",
+    "prompt": "Sunny / Clear: golden sun sphere with tapered solar rays, isolated transparent 3D-style illustration."
+  },
+  {
+    "name": "Mostly Clear",
+    "id": 6,
+    "asset": "Weather3D01",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-01b3ce6d-bf1f-4998-82af-9cfca2f2a60d.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Mostly Clear. Subject: a golden sun with one small white cloud across its lower right. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Partly Cloudy",
+    "id": 7,
+    "asset": "Weather3D02",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-e8066fc4-3d2c-4e7a-b07f-08ca7e617d70.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Partly Cloudy. Subject: a golden sun half concealed by two puffy white clouds. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Mostly Cloudy",
+    "id": 19,
+    "asset": "Weather3D03",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-d98031dc-ea1a-40fa-81d6-326e98ae15e5.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Mostly Cloudy. Subject: large bright voluminous white cumulus clouds. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Cloudy / Overcast",
+    "id": 2,
+    "asset": "Weather3D04",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-4e8e40af-8cd5-4ab4-9492-1b43038593eb.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Cloudy / Overcast. Subject: layered dense blue-gray cloud banks without sun. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Clear Night",
+    "id": 8,
+    "asset": "Weather3D05",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-38cc9e00-57c1-4259-ab54-ddb7a0560dbe.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Clear Night. Subject: a detailed luminous full moon, a few tiny stars and small wispy clouds. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Drizzle",
+    "id": 9,
+    "asset": "Weather3D06",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-896aa1fe-d406-4cac-abfe-aa5246a1a622.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Drizzle. Subject: a soft gray cloud releasing sparse fine droplets. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Rain",
+    "id": 1,
+    "asset": "Weather3D07",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-9c89e248-ac6d-4dc2-a7a0-22710da8ede0.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Rain. Subject: a blue-gray cloud releasing moderate long raindrops. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Heavy Rain",
+    "id": 20,
+    "asset": "Weather3D08",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-8f6bf42a-caed-4b13-b8c0-381caf3a67eb.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Heavy Rain. Subject: a dark dense cloud releasing many heavy slanting raindrops. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Sun Showers",
+    "id": 21,
+    "asset": "Weather3D09",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-4f7d8493-4750-418a-bf43-372d17f3bc12.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Sun Showers. Subject: a warm golden sun behind a white cloud with visible rain beneath. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Freezing Drizzle",
+    "id": 22,
+    "asset": "Weather3D10",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-611733c6-b5f0-4aba-a59c-fc38439902c0.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Freezing Drizzle. Subject: a pale cold cloud with sparse icy droplets and tiny icicles. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Freezing Rain",
+    "id": 23,
+    "asset": "Weather3D11",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-f3648b80-7404-4211-af1f-4fff9a6e314c.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Freezing Rain. Subject: an icy blue cloud with hanging icicles and glassy freezing raindrops. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Thunderstorm",
+    "id": 5,
+    "asset": "Weather3D12",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-421581b9-31a0-4f4f-b441-afb25eff96dd.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Thunderstorm. Subject: a dark charcoal cloud lit from within by violet branching lightning and rain. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Isolated Thunderstorms",
+    "id": 24,
+    "asset": "Weather3D13",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-d2b83b5f-e09b-4045-8714-91a87ffe48f5.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Isolated Thunderstorms. Subject: one small dark cloud with one distinct golden lightning bolt and light rain. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Scattered Thunderstorms",
+    "id": 25,
+    "asset": "Weather3D14",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-8fc2a168-b80d-4fe7-b85e-d2b64cdc131f.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Scattered Thunderstorms. Subject: three separate dark cloud masses with branching violet lightning and rain. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Strong Storms",
+    "id": 26,
+    "asset": "Weather3D15",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-d04e9a2c-1a4f-41cf-b972-f4ac76c980c7.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Strong Storms. Subject: a towering dark violet thundercloud with intense branching pink-violet lightning and heavy rain. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Hurricane",
+    "id": 17,
+    "asset": "Weather3D16",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-908f3380-4bc7-46ad-b1bf-120402f9c4be.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Hurricane. Subject: a dimensional white spiral hurricane cloud with a clearly defined central eye, viewed obliquely from above. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Tropical Storm",
+    "id": 27,
+    "asset": "Weather3D17",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-89adb9a1-a904-41c7-b414-f1e324678135.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Tropical Storm. Subject: a loose blue-gray spiral storm cloud with a developing central eye. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Snow",
+    "id": 3,
+    "asset": "Weather3D18",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-ea35dee2-53d9-4961-bdb7-3cd460d8841c.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Snow. Subject: a white cloud dropping distinct delicate crystalline snowflakes. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Heavy Snow",
+    "id": 11,
+    "asset": "Weather3D19",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-9589df26-f1f7-4863-bc8c-015a26101079.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Heavy Snow. Subject: a dense white cloud releasing many large crystalline snowflakes. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Flurries",
+    "id": 28,
+    "asset": "Weather3D20",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-3ac63be0-8b43-4b4f-87d5-436dd6509237.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Flurries. Subject: a small soft white cloud releasing a few widely spaced snowflakes. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Sun Flurries",
+    "id": 29,
+    "asset": "Weather3D21",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-87b215c0-59b9-46c3-aed6-36bb0ba662aa.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Sun Flurries. Subject: a golden sun behind a white cloud with scattered snowflakes below. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Blowing Snow",
+    "id": 30,
+    "asset": "Weather3D22",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-e59d4975-b817-4d21-92d5-f367606ab4f4.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Blowing Snow. Subject: a white cloud with sweeping horizontal snow trails and snowflakes. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Blizzard",
+    "id": 31,
+    "asset": "Weather3D23",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-84131bd2-3fb1-4aae-ba6c-bbe78fa1e478.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Blizzard. Subject: a dense swirling mass of snow and cloud driven sideways by strong wind. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Sleet",
+    "id": 32,
+    "asset": "Weather3D24",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-fc73c556-0fc4-413d-9e0f-21aeb41e3124.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Sleet. Subject: a gray-white cloud with both liquid raindrops and small icy pellets. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Wintry Mix",
+    "id": 33,
+    "asset": "Weather3D25",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-d03e30fd-d679-4936-bc99-e8e4f60ebaa8.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Wintry Mix. Subject: a white cloud releasing rain, ice pellets and crystalline snowflakes. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Hail",
+    "id": 12,
+    "asset": "Weather3D26",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-8602ccdc-98ae-4a62-b779-589f2adaeb50.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Hail. Subject: a blue-gray cloud releasing distinct translucent faceted ice balls. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Breezy",
+    "id": 4,
+    "asset": "Weather3D27",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-1fededac-4522-441e-b8a5-33c6476b94ef.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Breezy. Subject: three graceful translucent blue air ribbons curling around a few green leaves. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Windy",
+    "id": 13,
+    "asset": "Weather3D28",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-e40228e8-60c2-418b-a879-3b30f7e73cea.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Windy. Subject: strong sweeping blue translucent wind ribbons with several green leaves blown sideways. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Foggy",
+    "id": 14,
+    "asset": "Weather3D29",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-093d977d-fe61-4d5f-95d0-370a56a4c79f.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Foggy. Subject: low layered banks of wispy pale blue-gray fog. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Haze",
+    "id": 34,
+    "asset": "Weather3D30",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-5c36d9b8-17a4-483e-8659-0701709ff7fc.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Haze. Subject: a muted golden sun partly obscured by thin gray atmospheric haze. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Smoky",
+    "id": 35,
+    "asset": "Weather3D31",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-8d6553eb-897d-4a52-ba42-cceb6a64382f.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Smoky. Subject: a rising curled plume of dense charcoal and ash-gray smoke. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Blowing Dust",
+    "id": 36,
+    "asset": "Weather3D32",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-01492ed8-83a4-4c46-958b-05e3cd7c02d0.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Blowing Dust. Subject: a low sweeping amber sand and dust cloud. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Dust Storm",
+    "id": 15,
+    "asset": "Weather3D33",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-76b359fc-7e88-4a65-90f8-e8b07d444265.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Dust Storm. Subject: a dramatic swirling ochre dust funnel surrounded by dusty billows. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Extreme Heat",
+    "id": 16,
+    "asset": "Weather3D34",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-38acddf1-46e0-4826-91ab-c104ae698ff5.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Extreme Heat. Subject: a glowing orange sun beside a dimensional red hot thermometer, no numerals. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  },
+  {
+    "name": "Extreme Cold",
+    "id": 18,
+    "asset": "Weather3D35",
+    "path": "/Users/adeoyeayotomiwaoluwaseun/Library/Developer/Xcode/CodingAssistant/codex/generated_images/01a26ab2-9419-7dd0-84ff-91de69677c18/exec-25a83dbe-5796-4aaa-8088-bc8dbfc98dbc.png",
+    "prompt": "Use case: stylized-concept. Create ONE premium realistic 3D-style weather illustration for ATMORA: Extreme Cold. Subject: a crystalline ice-blue snowflake beside a frosted blue thermometer, no numerals. Cohesive polished weather icon family, soft volumetric cloud texture, physically plausible material highlights, cinematic soft upper-left lighting, blue-gray shadows and warm golden sunlight where relevant. Isolated centered object, front view except spiral storms viewed obliquely from above. Square composition with whole silhouette and 12% empty margin. Genuine transparent background. No text, labels, UI, card, border, ground plane, watermark. Detailed yet readable as a small weather icon."
+  }
+]

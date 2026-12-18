@@ -64,8 +64,13 @@ struct AppDebugChecksView: View {
         let decoded = try JSONDecoder().decode(AtmoraWidgetData.self, from: JSONEncoder().encode(widget))
         try check(decoded.city == snapshot.city && decoded.isDemo && decoded.displayTemperature == "63°", "Widget data round-trip and units")
         let settings = AppCustomization(defaults: defaults); settings.haptics = true; settings.appearance = "Light"
+        try check(!settings.showListenTab, "Listen is hidden from navigation by default")
+        settings.showListenTab = true
         let restoredSettings = AppCustomization(defaults: defaults)
         try check(restoredSettings.haptics && restoredSettings.colorScheme(tab: 0) == .light, "Customization persists")
+        try check(restoredSettings.showListenTab, "Showing Listen survives relaunch")
+        restoredSettings.showListenTab = false
+        try check(!AppCustomization(defaults: defaults).showListenTab, "Hiding Listen survives relaunch")
         print("PASS trip forecast limits, packing persistence, widget data and customization")
 
         let synthesizer = WeatherSoundSynthesizer()

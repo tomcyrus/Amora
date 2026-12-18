@@ -6,6 +6,7 @@ struct MoreView: View {
     @Bindable var preferences: OutfitPreferences
     @Bindable var player: SoundscapePlayer
     let wardrobe: WardrobeStore
+    let onListen: () -> Void
     let onPreferences: () -> Void
     let onSaved: () -> Void
     let onWidgets: () -> Void
@@ -35,6 +36,9 @@ struct MoreView: View {
             }.atmoraCard()
             VStack(alignment: .leading, spacing: 16) {
                 Text("Sound & touch").font(.headline)
+                settingsRow("Listen", subtitle: "Weather sounds for rest and focus", symbol: "headphones", action: onListen)
+                Toggle("Show Listen in navigation", isOn: $customization.showListenTab).font(.subheadline)
+                Divider()
                 Toggle("Match sounds to the weather", isOn: $customization.matchWeather).font(.subheadline)
                 Toggle("Weather haptics", isOn: $customization.haptics).font(.subheadline)
                 Text("Sound starts when you choose Play. Gentle haptics run while the app is open.").font(.caption).foregroundStyle(AtmoraStyle.muted)

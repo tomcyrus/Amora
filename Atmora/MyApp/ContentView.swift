@@ -2,7 +2,7 @@ import SwiftUI
 import WidgetKit
 
 private enum AppSheet: String, Identifiable {
-    case details, forecast, map, preferences, search, addItem, saved, preview, places, widgets, reminders, appearance, removed, nowPlaying
+    case details, forecast, map, preferences, search, addItem, saved, preview, places, widgets, reminders, appearance, removed, listen, nowPlaying
     var id: String { rawValue }
 }
 
@@ -70,7 +70,7 @@ struct ContentView: View {
             guard url.scheme == "atmora" else { return }
             onboarded = true
             switch url.host {
-            case "listen": selectedTab = 1; sheet = .nowPlaying; player.play(Soundscape.matched(to: current?.forecast.first?.kind ?? WidgetDataStore.read()?.kind ?? 1))
+            case "listen": selectedTab = customization.showListenTab ? 1 : 4; sheet = .nowPlaying; player.play(Soundscape.matched(to: current?.forecast.first?.kind ?? WidgetDataStore.read()?.kind ?? 1))
             case "reminders": selectedTab = 4; sheet = .reminders
             default: selectedTab = 0
             }
@@ -82,6 +82,9 @@ struct ContentView: View {
             }
         }
         .onChange(of: customization.matchWeather) { _, value in player.matchWeather = value }
+        .onChange(of: customization.showListenTab) { _, visible in
+            if !visible && selectedTab == 1 { selectedTab = 4 }
+        }
         .onChange(of: player.matchWeather) { _, value in customization.matchWeather = value }
         .onChange(of: customization.haptics) { _, value in player.hapticsEnabled = value; player.refreshHaptics() }
         .onChange(of: player.hapticsEnabled) { _, value in customization.haptics = value }
@@ -98,8 +101,10 @@ struct ContentView: View {
             Tab("Weather", systemImage: "cloud.sun", value: 0) {
                 page { weatherPage }.refreshable { await weather.refreshAndWait() }
             }
-            Tab("Listen", systemImage: "headphones", value: 1) {
-                page { SoundscapesView(player: player, weatherKind: current?.forecast.first?.kind, place: current?.city ?? weather.selectedPlace.name) }
+            if customization.showListenTab {
+                Tab("Listen", systemImage: "headphones", value: 1) {
+                    page { soundLibrary }
+                }
             }
             Tab("Closet", systemImage: "hanger", value: 2) {
                 page {
@@ -115,10 +120,24 @@ struct ContentView: View {
             Tab("More", systemImage: "square.grid.2x2", value: 4) {
                 page {
                     MoreView(customization: customization, preferences: preferences, player: player, wardrobe: wardrobe,
+                        onListen: { openListen() },
                         onPreferences: { sheet = .preferences }, onSaved: { sheet = .saved }, onWidgets: { sheet = .widgets },
                         onReminders: { sheet = .reminders }, onAppearance: { sheet = .appearance }, onRemoved: { sheet = .removed })
                 }
             }
+        }
+    }
+
+    private var soundLibrary: some View {
+        SoundscapesView(player: player, weatherKind: current?.forecast.first?.kind, place: current?.city ?? weather.selectedPlace.name)
+    }
+
+    private func openListen() {
+        if customization.showListenTab {
+            sheet = nil
+            selectedTab = 1
+        } else {
+            sheet = .listen
         }
     }
 
@@ -293,11 +312,12 @@ struct ContentView: View {
                 PlacesView(service: weather, preferences: preferences, onSearch: { sheet = .search }, onSelect: { place in weather.load(place: place); sheet = nil; selectedTab = 0 }, onSettings: { sheet = nil; selectedTab = 4 })
             }
         case .widgets:
-            WidgetGalleryView(weather: weather, preferences: preferences, onReminders: { sheet = .reminders }, onListen: { sheet = nil; selectedTab = 1 })
+            WidgetGalleryView(weather: weather, preferences: preferences, onReminders: { sheet = .reminders }, onListen: { openListen() })
         case .reminders:
             RemindersView(store: reminders, suggestedTitle: current.map { "Check the forecast for \($0.city) before leaving" } ?? "Check my packing list")
         case .appearance: AppearanceView(customization: customization)
         case .removed: RecentlyRemovedView(wardrobe: wardrobe)
+        case .listen: SheetPage(title: "Listen") { soundLibrary }
         case .nowPlaying: NowPlayingView(player: player, place: current?.city ?? weather.selectedPlace.name)
         }
     }

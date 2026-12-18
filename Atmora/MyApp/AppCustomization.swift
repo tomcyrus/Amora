@@ -7,12 +7,14 @@ final class AppCustomization {
     var reducedMotion: Bool { didSet { defaults.set(reducedMotion, forKey: "atmora.reducedMotion") } }
     var haptics: Bool { didSet { defaults.set(haptics, forKey: "atmora.haptics") } }
     var matchWeather: Bool { didSet { defaults.set(matchWeather, forKey: "atmora.matchWeather") } }
+    var showListenTab: Bool { didSet { defaults.set(showListenTab, forKey: "atmora.showListenTab") } }
     init(defaults: UserDefaults = .standard) {
         self.defaults = defaults
         appearance = defaults.string(forKey: "atmora.appearance") ?? "Atmospheric"
         reducedMotion = defaults.bool(forKey: "atmora.reducedMotion")
         haptics = defaults.bool(forKey: "atmora.haptics")
         matchWeather = defaults.object(forKey: "atmora.matchWeather") as? Bool ?? true
+        showListenTab = defaults.bool(forKey: "atmora.showListenTab")
     }
     func colorScheme(tab: Int) -> ColorScheme? {
         switch appearance {

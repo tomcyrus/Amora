@@ -15,7 +15,7 @@ Open **ATMORA.xcodeproj**, select the **ATMORA** scheme, and run on an iPhone si
 - **Widgets:** an embedded WidgetKit extension with weather, reminder and sound-shortcut widgets. Weather widgets use the shared selected city and units and can refresh from OpenWeather. The sound widget opens the app’s weather-matched player; audio and optional haptics start in the app after the user taps it.
 - **More:** theme selection, reduced animation, weather appearances, audio matching, haptics, temperature units, outfit preferences, saved outfits, sample wardrobe control, widget setup, and scheduled local reminders.
 
-Five native iOS tabs keep the destinations distinct: Weather, Listen, Closet, Trips, More. Places, detailed forecasts, wardrobe capture, widgets, and reminders open within their relevant flows.
+Four native iOS tabs are visible by default: Weather, Closet, Trips, More. Listen opens from More, where **Show Listen in navigation** enables or disables its optional tab. This choice persists across launches, and sound widgets still open the player when the tab is hidden. Places, detailed forecasts, wardrobe capture, widgets, and reminders open within their relevant flows.
 
 ## Weather configuration
 

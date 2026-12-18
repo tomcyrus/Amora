@@ -6,9 +6,9 @@ struct ATMORAApp: App {
         WindowGroup("ATMORA") {
             #if DEBUG
             if ProcessInfo.processInfo.arguments.contains("--run-checks") { AppDebugChecksView() }
-            else { ContentView() }
+            else { AtmoraAppRoot() }
             #else
-            ContentView()
+            AtmoraAppRoot()
             #endif
         }
     }

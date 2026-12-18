@@ -69,3 +69,7 @@ Project files can be regenerated after adding source files with `python3 Scripts
 Design guidance: [Apple tab bars](https://developer.apple.com/design/human-interface-guidelines/tab-bars), [WidgetKit interactivity](https://developer.apple.com/documentation/widgetkit/adding-interactivity-to-widgets-and-live-activities), and [RealityKit Object Capture](https://developer.apple.com/documentation/realitykit/creating-3d-objects-from-photographs).
 
 Latest results are recorded in [Design/verification.md](Design/verification.md). The optional `--live-checks` argument checks the bundled OpenWeather integration against the live service.
+
+## App icon and splash
+
+The app has a shared cloud-and-orbit identity, with default/dark/tinted Home Screen icons, a native launch storyboard, and a matching splash that fades into the app without waiting for weather requests. Reduced-motion preferences shorten the fade. See [Design/Branding/README.md](Design/Branding/README.md) for the vector master, asset regeneration and branding verification.

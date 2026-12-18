@@ -11,3 +11,12 @@
 - Credentials: the local OpenWeather resource remains ignored by Git.
 
 Physical acceptance remains open for camera captures and photogrammetry quality, AR placement, haptic feel, real notification delivery and Home Screen widget placement. App Group provisioning is required for a signed device installation. The sound widget opens the app; haptics run while the app is in the foreground. A single-photo interactive preview does not recover the unseen sides of a garment or measure fit.
+
+## Branding — 18 December 2026
+
+- Default, dark and tinted icons render at 1024×1024 as opaque RGB PNGs. The shared launch emblem preserves transparency.
+- Compiled app-icon registration, named launch assets and native launch storyboard checks passed in the simulator.
+- Native launch and SwiftUI splash previews were inspected for consistent emblem placement, typography and color.
+- The splash fades without a minimum timer or weather dependency; its state is isolated from app data stores and respects Reduce Motion.
+- Final debug simulator and release iPhone SDK builds passed without compiler warnings. Both Xcode entry points share the same icon and launch configuration.
+- App build number is 3. Previews are under `Design/Previews`; the reproducible vector master and renderer are documented under `Design/Branding`.

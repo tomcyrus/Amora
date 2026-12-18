@@ -15,6 +15,7 @@ struct AppDebugChecksView: View {
     struct Failed: Error { let message: String }
     static func check(_ condition: @autoclosure () -> Bool, _ message: String) throws { guard condition() else { throw Failed(message: message) } }
     static func run() async throws {
+        if ProcessInfo.processInfo.arguments.contains("--branding-checks") { try await brandingChecks(); return }
         let folder = URL.temporaryDirectory.appendingPathComponent("checks-" + UUID().uuidString)
         defer { try? FileManager.default.removeItem(at: folder) }
         let suite = "atmora.checks." + UUID().uuidString
@@ -113,11 +114,33 @@ struct AppDebugChecksView: View {
         try await snapshotView(ScrollView { SoundscapesView(player: previewPlayer, weatherKind: 1, place: "Rome").padding(20) }.background(AtmoraStyle.background), name: "sound-library", scheme: .dark, output: output)
         print("PASS SwiftUI design renders at \(output.path)")
     }
+    static func brandingChecks() async throws {
+        let icons = Bundle.main.object(forInfoDictionaryKey: "CFBundleIcons") as? [String: Any]
+        let primary = icons?["CFBundlePrimaryIcon"] as? [String: Any]
+        try check(primary?["CFBundleIconName"] as? String == "AppIcon", "App icon registered in compiled Info.plist")
+        try check(UIImage(named: "BrandMark") != nil && UIColor(named: "LaunchBackground") != nil, "Shared launch assets are bundled")
+        try check(Bundle.main.object(forInfoDictionaryKey: "UILaunchStoryboardName") as? String == "LaunchScreen", "Native launch screen configured")
+        guard let controller = UIStoryboard(name: "LaunchScreen", bundle: .main).instantiateInitialViewController() else { throw Failed(message: "Launch storyboard missing") }
+        func descendants(_ view: UIView) -> [UIView] { [view] + view.subviews.flatMap { descendants($0) } }
+        let children = descendants(controller.view)
+        try check(children.compactMap { ($0 as? UIImageView)?.image }.count == 1, "Native launch mark resolves")
+        try check(children.compactMap { ($0 as? UILabel)?.text }.contains("atmora"), "Native launch wordmark resolves")
+        let output = URL.documentsDirectory.appendingPathComponent("DesignChecks", isDirectory: true)
+        try FileManager.default.createDirectory(at: output, withIntermediateDirectories: true)
+        try await snapshotView(SplashScreenView(), name: "splash-screen", scheme: .dark, output: output)
+        try await snapshotController(controller, name: "native-launch-screen", scheme: .dark, output: output)
+        print("PASS compiled app icon, shared brand assets and native launch storyboard")
+        print("PASS branding renders at \(output.path)")
+    }
+
     static func snapshotView<V: View>(_ view: V, name: String, scheme: ColorScheme, output: URL) async throws {
+        let controller = UIHostingController(rootView: view.environment(\.colorScheme, scheme).environment(\.atmoraMotionDisabled, true))
+        try await snapshotController(controller, name: name, scheme: scheme, output: output)
+    }
+    static func snapshotController(_ controller: UIViewController, name: String, scheme: ColorScheme, output: URL) async throws {
         guard let scene = UIApplication.shared.connectedScenes.first as? UIWindowScene else { throw Failed(message: "No rendering scene") }
         let previous = scene.windows.first { $0.isKeyWindow }
         let window = UIWindow(windowScene: scene)
-        let controller = UIHostingController(rootView: view.environment(\.colorScheme, scheme).environment(\.atmoraMotionDisabled, true))
         window.overrideUserInterfaceStyle = scheme == .dark ? .dark : .light
         window.frame = CGRect(x: 0, y: 0, width: 393, height: 852)
         window.rootViewController = controller
